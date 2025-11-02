@@ -1,0 +1,41 @@
+# Core
+ollama>=0.3.0
+loguru>=0.7.0
+PyYAML>=6.0.1
+python-dotenv>=1.0.0
+
+# Memory & Embeddings
+pinecone-client>=3.0.0
+sentence-transformers>=2.2.2
+supabase>=2.3.0
+
+# Social Media
+pytchat>=0.5.0
+praw>=7.7.0
+tweepy>=4.14.0
+google-api-python-client>=2.0.0
+
+# Video/Audio
+moviepy>=1.0.3
+soundfile>=0.12.1
+
+# UI
+gradio>=4.44.0
+pandas>=2.2.0
+
+# Utilities
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+websocket-client>=1.8.0
+pyvts>=0.3.0
+
+# Image Generation
+diffusers>=0.30.0
+torch>=2.1.0
+transformers>=4.40.0
+Pillow>=10.0.0
+
+# Dev/Testing
+pytest>=8.0.0
+black>=24.0.0
+moviepy
